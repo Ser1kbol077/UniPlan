@@ -13,3 +13,20 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Signing credentials and local secrets
+*.jks
+*.keystore
+keystore.properties
+key.properties
+secrets.properties
+.env
+.env.*
+
+# IDE and generated output
+.idea/
+.kotlin/
+**/build/
+*.apk
+*.aab
+/app/release/
